@@ -2,58 +2,55 @@
 <html>
     <head>
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>gifting tree!</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Message Tree!!</title>
         <link rel="stylesheet" href="main.css">
     </head>
-
-   
-
-   
-
-    <dialog id="readBox">
-        <img id="readGift" alt="" width="80">
-        <p id="readMessage"></p>
-        <p id="readName" class="note"></p>
-        <button id="readClose" class="outline">close</button>
-    </dialog>
-
     <body>
-        <h1>Message me this</h1>
-        <p id="count">0 messages!</p>
-        <b><i>Put a message on the tree, and it'll stay there forever.</i></b>
+        <h1>WHATS UP! THE SKY!</h1>
+        <p id="count">messages: 0</p>
+ 
         <div id="tree">
-        <img id="treeImage" src="tree..png" alt="tree..png">
+            <img id="treeImage" src="tree.png" alt="The tree">
         </div>
-         <p id="hint" hidden>tap the tree where you want your message</p>
+ 
+        <button id="hangButton">drop off a message!</button>
+        <button id="cancelButton" class="outline" hidden>cancel</button>
+        <p id="hint" hidden>tap the tree where you want your message!</p>
+ 
         <dialog id="writeBox">
             <form id="form">
-             <h2>Send me a message!</h2>
-
-             <p>Pick a gift:</p>
-             <div id="picker">
-                <label><input type="radio" name="gift" checked><img src="gift1.png" alt="Gift 1"></label>
-                <label><input type="radio" name="gift" checked><img src="gift2.png" alt="Gift 2"></label>
-                <label><input type="radio" name="gift" checked><img src="gift3.png" alt="Gift 3"></label>
-             </div>
-            <label for="nameInput">name</label>
-            <input id="nameInput" type="text" maxlength="30" required>
-
-            <label for="messageInput">your message</label>
-            <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
-            
-            <p class="note">wsg chat :]</p>
-
-            <button type="submit">hang gift on da tree</button>
-            <button type="button" id="formCancel" class="outline">cancel</button>
-             </form>
+                <h2>message me this</h2>
+ 
+                <p>pick an ornament:</p>
+                <div id="picker">
+                    <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png" alt="Gift 1"></label>
+                    <label><input type="radio" name="gift" value="gift2.png"><img src="gift2.png" alt="Gift 2"></label>
+                    <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png" alt="Gift 3"></label>
+                </div>
+ 
+                <label for="nameInput">your name</label>
+                <input id="nameInput" type="text" maxlength="30" required>
+ 
+                <label for="messageInput">your message</label>
+                <textarea id="messageInput" maxlength="200" rows="4" required></textarea>
+ 
+                <p class="note">whats up!</p>
+ 
+                <button type="submit">insert message</button>
+                <button type="button" id="formCancel" class="outline">cancel</button>
+            </form>
         </dialog>
-        <button id="hangButton">leave me a message</button>
-        <button id="cancelButton" class="outline" hidden>cancel :[</button>
-
+ 
+        <dialog id="readBox">
+            <img id="readGift" alt="" width="80">
+            <p id="readMessage"></p>
+            <p id="readName" class="note"></p>
+            <button id="closeButton" class="outline">close</button>
+        </dialog>
+ 
         <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-        <Script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
         <script src="script.js"></script>
     </body>
-
 </html>
