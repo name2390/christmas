@@ -26,7 +26,7 @@ const readBox = document.getElementById("readBox");
 const readGift = document.getElementById("readGift");
 const readMessage = document.getElementById("readMessage");
 const readName = document.getElementById("readName");
-const closeButton = document.getElementById("closeButton");
+const closeButton = document.getElementById("readClose");
 
 let tapX = 0;
 let tapY = 0;
@@ -35,7 +35,7 @@ let placing = false
 
 function showGift(gift) {
     const image = document.createElement("img");
-    image.src = "gift.png";
+    image.src = gift.picture;
     image.className = "gift";
     image.style.left = gift.x + "%";
     image.style.top = gift.y + "%";
